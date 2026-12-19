@@ -1,0 +1,121 @@
+{
+ "seed": 7,
+ "arbres": 104,
+ "variables": 61,
+ "patients": {
+  "A_train": 14235,
+  "A_val": 2033,
+  "A_test": 4068,
+  "B_externe": 20000
+ },
+ "A_test": {
+  "heures": 158239,
+  "prevalence_horaire_pct": 2.2554490359519463,
+  "auroc": 0.7732192154581841,
+  "auroc_ic95": [
+   0.7571317684611775,
+   0.7905718327391126
+  ],
+  "auprc": 0.08055806799700131,
+  "auprc_ic95": [
+   0.06991459238751578,
+   0.09357964864946636
+  ],
+  "points_de_fonctionnement": [
+   {
+    "cible_fausses_alertes_patients": 10,
+    "seuil": 0.07541669486090541,
+    "patients_non_septiques_alertes_pct": 10.798376184032477,
+    "patients_septiques_detectes_avant_debut_pct": 43.69973190348526,
+    "avance_mediane_h": 36.0,
+    "avance_q1_q3_h": [
+     9.5,
+     67.5
+    ],
+    "n_septiques": 373,
+    "n_non_septiques": 3695
+   },
+   {
+    "cible_fausses_alertes_patients": 20,
+    "seuil": 0.04795146966353059,
+    "patients_non_septiques_alertes_pct": 20.351826792963465,
+    "patients_septiques_detectes_avant_debut_pct": 62.734584450402146,
+    "avance_mediane_h": 30.5,
+    "avance_q1_q3_h": [
+     10.0,
+     68.0
+    ],
+    "n_septiques": 373,
+    "n_non_septiques": 3695
+   },
+   {
+    "cible_fausses_alertes_patients": 30,
+    "seuil": 0.03474215650931001,
+    "patients_non_septiques_alertes_pct": 29.959404600811908,
+    "patients_septiques_detectes_avant_debut_pct": 72.92225201072387,
+    "avance_mediane_h": 30.5,
+    "avance_q1_q3_h": [
+     12.0,
+     67.75
+    ],
+    "n_septiques": 373,
+    "n_non_septiques": 3695
+   }
+  ]
+ },
+ "B_externe": {
+  "heures": 761995,
+  "prevalence_horaire_pct": 1.4147074455869133,
+  "auroc": 0.7544570080328865,
+  "auroc_ic95": [
+   0.7433249992726604,
+   0.7678332826467447
+  ],
+  "auprc": 0.05383254982893514,
+  "auprc_ic95": [
+   0.048630261197206405,
+   0.060323517765722
+  ],
+  "points_de_fonctionnement": [
+   {
+    "cible_fausses_alertes_patients": 10,
+    "seuil": 0.07541669486090541,
+    "patients_non_septiques_alertes_pct": 6.050482553823311,
+    "patients_septiques_detectes_avant_debut_pct": 29.071803852889666,
+    "avance_mediane_h": 29.5,
+    "avance_q1_q3_h": [
+     5.0,
+     72.0
+    ],
+    "n_septiques": 1142,
+    "n_non_septiques": 18858
+   },
+   {
+    "cible_fausses_alertes_patients": 20,
+    "seuil": 0.04795146966353059,
+    "patients_non_septiques_alertes_pct": 14.344044967652986,
+    "patients_septiques_detectes_avant_debut_pct": 48.68651488616462,
+    "avance_mediane_h": 28.0,
+    "avance_q1_q3_h": [
+     5.0,
+     73.25
+    ],
+    "n_septiques": 1142,
+    "n_non_septiques": 18858
+   },
+   {
+    "cible_fausses_alertes_patients": 30,
+    "seuil": 0.03474215650931001,
+    "patients_non_septiques_alertes_pct": 23.448934139357302,
+    "patients_septiques_detectes_avant_debut_pct": 60.507880910683014,
+    "avance_mediane_h": 29.0,
+    "avance_q1_q3_h": [
+     6.0,
+     75.0
+    ],
+    "n_septiques": 1142,
+    "n_non_septiques": 18858
+   }
+  ]
+ }
+}

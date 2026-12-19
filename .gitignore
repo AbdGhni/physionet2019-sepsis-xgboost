@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/
+yolo_data/
+runs/
+*.pt
+*.zip
+.ipynb_checkpoints/
